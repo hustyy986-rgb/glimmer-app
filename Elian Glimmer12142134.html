@@ -1,0 +1,181 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.4">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="zh-CN"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="apple-mobile-web-app-capable" content="yes"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="apple-mobile-web-app-status-bar-style" content="default"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;微光 Glimmer - 心理健康关怀应用&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>:root {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>/* 默认深色模式 */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--bg-primary: #0f172a; --bg-secondary: #1e293b; --bg-card: rgba(30, 41, 59, 0.7);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--bg-overlay: rgba(15, 23, 42, 0.85); --text-primary: #f1f5f9; --text-secondary: #94a3b8;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--text-light: #64748b; --accent-primary: #818cf8; --accent-secondary: #c084fc;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--accent-soft: rgba(148, 163, 184, 0.2);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--gradient-bg: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #172554 100%);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--gradient-accent: linear-gradient(135deg, #818cf8 0%, #c084fc 100%);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--gradient-btn: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--gradient-danger: linear-gradient(135deg, #ef4444 0%, #f59e0b 100%);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--shadow-light: 0 4px 20px rgba(0, 0, 0, 0.3); --shadow-medium: 0 8px 30px rgba(0, 0, 0, 0.4);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--shadow-large: 0 15px 40px rgba(0, 0, 0, 0.5); --shadow-soft: 0 2px 10px rgba(0, 0, 0, 0.2);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--circle-bg: radial-gradient(circle, rgba(129, 140, 248, 0.2) 0%, transparent 70%);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--radius-small: 8px; --radius-medium: 12px; --radius-large: 20px; --radius-full: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--transition-gentle: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--font-primary: -apple-system, BlinkMacSystemFont, "Noto Sans SC", "Inter", sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--font-weight-medium: 500; --font-weight-bold: 700;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>[data-theme="light"] {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--bg-primary: #fdfbf7; --bg-secondary: #ffffff; --bg-card: rgba(255, 255, 255, 0.75);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--bg-overlay: rgba(255, 255, 255, 0.9); --text-primary: #2c3e50; --text-secondary: #64748b;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--text-light: #94a3b8; --accent-primary: #74b9ff; --accent-secondary: #a29bfe;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--accent-soft: rgba(0, 0, 0, 0.05);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--gradient-bg: linear-gradient(135deg, #fdfbf7 0%, #eef2f3 50%, #e6e9f0 100%);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--gradient-accent: linear-gradient(135deg, #74b9ff 0%, #a29bfe 100%);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--gradient-btn: linear-gradient(135deg, #74b9ff 0%, #81ecec 100%);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--shadow-light: 0 2px 15px rgba(116, 185, 255, 0.15);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--shadow-medium: 0 4px 25px rgba(116, 185, 255, 0.2);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--shadow-large: 0 8px 35px rgba(116, 185, 255, 0.25);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--shadow-soft: 0 1px 8px rgba(0, 0, 0, 0.05);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--circle-bg: radial-gradient(circle, rgba(116, 185, 255, 0.1) 0%, transparent 70%);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>* { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>body { font-family: var(--font-primary); background: var(--bg-primary); color: var(--text-primary); min-height: 100vh; display: flex; flex-direction: column; line-height: 1.6; overflow-x: hidden; transition: background 0.5s ease, color 0.5s ease; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>body::before { content: ''; position: fixed; top: -50%; right: -50%; width: 200%; height: 200%; background: radial-gradient(circle at 25% 25%, var(--accent-primary) 0%, transparent 40%), radial-gradient(circle at 75% 75%, var(--accent-secondary) 0%, transparent 40%); opacity: 0.15; filter: blur(60px); animation: float 25s ease-in-out infinite alternate; z-index: -1; pointer-events: none; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes float { 0% { transform: rotate(0deg) translate(0, 0); } 100% { transform: rotate(15deg) translate(-20px, 20px); } }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>header { background: var(--bg-overlay); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); padding: clamp(25px, 8vw, 45px) clamp(20px, 5vw, 30px) clamp(20px, 4vw, 25px); text-align: center; position: relative; border-bottom: 1px solid var(--accent-soft); transition: background 0.3s ease; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.top-controls { position: absolute; top: 15px; right: 20px; display: flex; gap: 10px; z-index: 10; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.icon-btn { background: var(--bg-card); color: var(--text-primary); width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 1px solid var(--accent-soft); cursor: pointer; transition: var(--transition); box-shadow: var(--shadow-soft); font-size: 16px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.icon-btn:hover { transform: scale(1.1); border-color: var(--accent-primary); color: var(--accent-primary); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.language-toggle { padding: 0 12px; border-radius: 20px; width: auto; font-size: 12px; font-weight: var(--font-weight-medium); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>h1 { font-size: clamp(24px, 6vw, 32px); font-weight: 300; margin: 0 0 clamp(8px, 2vw, 12px) 0; background: var(--gradient-accent); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.subtitle { color: var(--text-secondary); font-size: clamp(14px, 3.5vw, 17px); margin: 0; opacity: 0.9; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>#app-content { flex: 1; overflow-y: auto; padding: clamp(20px, 5vw, 30px); scroll-behavior: smooth; -webkit-overflow-scrolling: touch; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.page { display: none; animation: fadeInGentle 0.6s ease-out; max-width: 600px; margin: 0 auto; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.page.active { display: block; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes fadeInGentle { from { opacity: 0; transform: translateY(15px); } to { opacity: 1; transform: translateY(0); } }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card { background: var(--bg-card); backdrop-filter: blur(15px); -webkit-backdrop-filter: blur(15px); border-radius: var(--radius-large); padding: clamp(20px, 5vw, 30px); margin-bottom: clamp(20px, 5vw, 30px); box-shadow: var(--shadow-light); transition: var(--transition-gentle); border: 1px solid var(--accent-soft); position: relative; overflow: hidden; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card:hover { transform: translateY(-3px); box-shadow: var(--shadow-medium); border-color: var(--accent-primary); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card h3 { margin: 0 0 clamp(18px, 4vw, 24px) 0; font-size: clamp(18px, 4.5vw, 22px); font-weight: var(--font-weight-medium); color: var(--text-primary); display: flex; align-items: center; gap: 8px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card h3::before { content: '✨'; font-size: 1.1em; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.btn { display: block; width: 100%; padding: clamp(14px, 3.5vw, 18px) clamp(20px, 4vw, 25px); margin: clamp(10px, 2.5vw, 15px) 0; border: none; border-radius: var(--radius-medium); font-size: clamp(15px, 3.8vw, 17px); font-family: var(--font-primary); font-weight: var(--font-weight-medium); cursor: pointer; transition: var(--transition-gentle); text-align: left; position: relative; overflow: hidden; background: var(--bg-secondary); color: var(--text-primary); border: 1px solid var(--accent-soft); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.btn-status { background: transparent; border: 1px solid var(--accent-soft); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.btn-status:hover { background: var(--bg-secondary); border-color: var(--accent-primary); transform: translateX(5px); box-shadow: var(--shadow-soft); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.btn-sos { background: var(--gradient-danger); color: white; font-weight: var(--font-weight-bold); text-align: center; margin-top: clamp(25px, 6vw, 35px); box-shadow: var(--shadow-light); letter-spacing: 0.5px; border: none; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.btn-sos:hover { transform: translateY(-3px); box-shadow: var(--shadow-medium); filter: brightness(1.1); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.task-item { display: flex; align-items: center; padding: clamp(15px, 3.5vw, 20px) clamp(10px, 2vw, 15px); margin-bottom: clamp(8px, 2vw, 12px); border-radius: var(--radius-medium); cursor: pointer; transition: var(--transition); background: rgba(255,255,255,0.03); border: 1px solid var(--accent-soft); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.task-item:hover { background: var(--bg-overlay); transform: translateX(5px); border-color: var(--accent-secondary); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.task-checkbox { width: clamp(20px, 5vw, 24px); height: clamp(20px, 5vw, 24px); border: 2px solid var(--accent-primary); border-radius: var(--radius-full); margin-right: clamp(12px, 3vw, 18px); display: flex; align-items: center; justify-content: center; transition: var(--transition-gentle); flex-shrink: 0; background: transparent; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.task-item.completed .task-checkbox { background: var(--gradient-accent); border-color: transparent; transform: scale(1.1); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.task-item.completed .task-checkbox::after { content: '✓'; color: white; font-size: 14px; font-weight: bold; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.task-item.completed .task-text { text-decoration: line-through; color: var(--text-light); opacity: 0.7; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.task-text { flex: 1; font-size: clamp(15px, 3.8vw, 17px); color: var(--text-primary); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.task-progress { text-align: right; font-size: clamp(13px, 3.2vw, 15px); color: var(--text-secondary); margin-top: 15px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.breathe-container { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: clamp(300px, 60vh, 450px); padding: 40px; position: relative; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.breathe-container::before { content: ''; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: clamp(200px, 50vw, 300px); height: clamp(200px, 50vw, 300px); background: var(--circle-bg); border-radius: var(--radius-full); animation: breathe-glow 4s ease-in-out infinite; z-index: 0; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes breathe-glow { 0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.3; } 50% { transform: translate(-50%, -50%) scale(1.2); opacity: 0.6; } }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.circle { width: clamp(140px, 35vw, 180px); height: clamp(140px, 35vw, 180px); background: var(--gradient-accent); border-radius: var(--radius-full); transform: scale(1); transition: var(--transition-gentle); cursor: pointer; position: relative; z-index: 2; box-shadow: var(--shadow-medium); display: flex; align-items: center; justify-content: center; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.circle::after { content: 'Start'; color: white; font-size: 14px; opacity: 0.8; font-weight: 500; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>[lang="zh-CN"] .circle::after { content: '开始'; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.circle.breathing::after { content: ''; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.circle:hover { transform: scale(1.05); box-shadow: var(--shadow-large); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.breathing { animation: breathe-animation 8s infinite ease-in-out; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes breathe-animation { 0% { transform: scale(1); opacity: 0.8; } 40% { transform: scale(1.4); opacity: 1; } 50% { transform: scale(1.4); opacity: 1; } 100% { transform: scale(1); opacity: 0.8; } }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.breathe-text { margin-top: 40px; font-size: 18px; color: var(--text-secondary); text-align: center; min-height: 50px; z-index: 2; background: var(--bg-overlay); padding: 10px 20px; border-radius: 20px; border: 1px solid var(--accent-soft); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.sos-info { text-align: center; font-size: 13px; color: var(--text-light); margin-top: 15px; opacity: 0.7; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>nav { background: var(--bg-overlay); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); padding: 15px 20px; padding-bottom: env(safe-area-inset-bottom, 20px); display: flex; justify-content: space-around; border-top: 1px solid var(--accent-soft); z-index: 50; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.nav-item { color: var(--text-secondary); font-size: 12px; text-align: center; cursor: pointer; padding: 8px 20px; border-radius: var(--radius-medium); transition: var(--transition); display: flex; flex-direction: column; align-items: center; gap: 4px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.nav-item .icon { font-size: 22px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.nav-item.active { color: var(--accent-primary); background: var(--bg-secondary); box-shadow: var(--shadow-soft); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.nav-item.active .icon { transform: translateY(-2px); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.feedback-modal { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.6); backdrop-filter: blur(10px); display: flex; align-items: center; justify-content: center; z-index: 1000; opacity: 0; visibility: hidden; transition: var(--transition); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.feedback-modal.active { opacity: 1; visibility: visible; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.modal-content { background: var(--bg-secondary); padding: 30px; border-radius: var(--radius-large); max-width: 85%; width: 320px; text-align: center; transform: scale(0.9); transition: var(--transition-gentle); box-shadow: var(--shadow-large); border: 1px solid var(--accent-soft); color: var(--text-primary); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.feedback-modal.active .modal-content { transform: scale(1); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.modal-message { margin-bottom: 25px; font-size: 18px; line-height: 1.5; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.modal-close { background: var(--gradient-accent); color: white; border: none; padding: 10px 30px; border-radius: 25px; cursor: pointer; font-size: 16px; box-shadow: var(--shadow-medium); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="top-controls"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button class="icon-btn language-toggle" onclick="toggleLanguage()" aria-label="切换语言"&gt;&lt;span id="lang-btn"&gt;En&lt;/span&gt;&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button class="icon-btn" onclick="toggleTheme()" aria-label="切换主题" id="theme-btn"&gt;🌙&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1 id="page-title"&gt;早安&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="subtitle" id="subtitle"&gt;今天只需要做一点点就好。&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="app-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="page-home" class="page active"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h3 id="feeling-title"&gt;现在的感觉？&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button class="btn btn-status" onclick="showFeedback('feeling-low')"&gt;🔋 &lt;span data-i18n="feeling.low"&gt;电量耗尽，想躲起来&lt;/span&gt;&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button class="btn btn-status" onclick="showFeedback('feeling-lonely')"&gt;🌧️ &lt;span data-i18n="feeling.lonely"&gt;有点孤单，但不想说话&lt;/span&gt;&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button class="btn btn-status" onclick="showFeedback('feeling-good')"&gt;🌤️ &lt;span data-i18n="feeling.good"&gt;感觉还不错&lt;/span&gt;&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h3 id="tasks-title"&gt;微小胜利&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div id="task-list"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="task-progress" id="task-progress"&gt;0/5 已完成&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="page-breathe" class="page"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="breathe-container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="circle" id="breathe-circle" role="button" tabindex="0" aria-label="开始呼吸练习"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="breathe-text" id="breathe-instruction"&gt;&lt;span data-i18n="breathe.start"&gt;点击圆圈开始深呼吸&lt;/span&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a id="sos-btn" href="#" class="btn btn-sos" role="button"&gt;🚨 &lt;span data-i18n="sos.button"&gt;给信任的人发信号&lt;/span&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="sos-info"&gt;&lt;span data-i18n="sos.info"&gt;点击将跳转短信界面&lt;/span&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;nav role="navigation"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="nav-item active" onclick="switchPage('home', this)" role="button" tabindex="0"&gt;&lt;span class="icon"&gt;🏠&lt;/span&gt;&lt;span data-i18n="nav.home"&gt;陪伴&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="nav-item" onclick="switchPage('breathe', this)" role="button" tabindex="0"&gt;&lt;span class="icon"&gt;🌬️&lt;/span&gt;&lt;span data-i18n="nav.breathe"&gt;呼吸&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/nav&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="feedback-modal" id="feedback-modal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="modal-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="modal-message" id="modal-message"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button class="modal-close" onclick="hideFeedback()"&gt;&lt;span data-i18n="modal.ok"&gt;好的&lt;/span&gt;&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const i18n={zh:{lang:'zh-CN',title:{morning:'早安',afternoon:'午安',evening:'晚安'},subtitle:{morning:'今天只需要做一点点就好。',afternoon:'慢慢来，一切都来得及。',evening:'辛苦了，好好休息吧。'},nav:{home:'陪伴',breathe:'呼吸'},feeling:{title:'现在的感觉？',low:'电量耗尽，想躲起来',lonely:'有点孤单，但不想说话',good:'感觉还不错'},tasks:{title:'微小胜利',items:['喝一杯温水','深呼吸三次','拉开窗帘一点点','洗一把脸','吃一点喜欢的东西'],progress:'{completed}/{total} 已完成'},breathe:{start:'点击圆圈开始深呼吸',inhale:'跟随圆圈吸气...',exhale:'跟随圆圈呼气...'},sos:{button:'给信任的人发信号',info:'点击将跳转短信界面'},modal:{ok:'好的'},feedback:{'feeling-low':'没关系，好好休息 🛌','feeling-lonely':'我在，一直都在 🫂','feeling-good':'太棒了，为你开心 ✨','task-complete':'做得好 🎫','all-complete':'太棒了！你已经完成了所有任务，为自己感到骄傲吧！🎉'}},en:{lang:'en',title:{morning:'Good Morning',afternoon:'Good Afternoon',evening:'Good Evening'},subtitle:{morning:'Just a little bit today is enough.',afternoon:'Take it slow, everything works out.',evening:'You\'ve worked hard, rest well.'},nav:{home:'Home',breathe:'Breathe'},feeling:{title:'How are you feeling?',low:'Battery drained, want to hide',lonely:'A bit lonely, quiet time',good:'Feeling pretty good'},tasks:{title:'Small Wins',items:['Drink a glass of water','Take 3 deep breaths','Open the curtains','Wash your face','Eat a treat'],progress:'{completed}/{total} completed'},breathe:{start:'Tap circle to start',inhale:'Inhale with circle...',exhale:'Exhale with circle...'},sos:{button:'Signal Trusted Contact',info:'Opens SMS app'},modal:{ok:'OK'},feedback:{'feeling-low':'It\'s okay, rest well 🛌','feeling-lonely':'I\'m here with you 🫂','feeling-good':'That\'s great! ✨','task-complete':'Well done 🎫','all-complete':'Amazing! You\'ve completed all tasks! 🎉'}}};</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let currentLang='zh',isBreathing=false,breatheInterval;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function init(){detectLanguage();initTheme();setGreeting();renderTasks();updateTaskProgress();setupSOS();updateUI();setupAccessibility()}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function initTheme(){const savedTheme=localStorage.getItem('glimmer-theme');if(savedTheme==='light'){document.documentElement.setAttribute('data-theme','light');updateThemeIcon('light')}else{updateThemeIcon('dark')}}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function toggleTheme(){const currentTheme=document.documentElement.getAttribute('data-theme');const newTheme=currentTheme==='light'?'dark':'light';if(newTheme==='light'){document.documentElement.setAttribute('data-theme','light')}else{document.documentElement.removeAttribute('data-theme')}localStorage.setItem('glimmer-theme',newTheme);updateThemeIcon(newTheme)}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function updateThemeIcon(theme){const btn=document.getElementById('theme-btn');btn.textContent=theme==='light'?'☀️':'🌙'}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function detectLanguage(){const saved=localStorage.getItem('glimmer-lang');if(saved&amp;&amp;i18n[saved]){currentLang=saved}else{const browserLang=navigator.language||navigator.userLanguage;currentLang=browserLang.startsWith('en')?'en':'zh'}}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function toggleLanguage(){currentLang=currentLang==='zh'?'en':'zh';localStorage.setItem('glimmer-lang',currentLang);updateUI()}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function updateUI(){const lang=i18n[currentLang];document.documentElement.lang=lang.lang;document.getElementById('lang-btn').textContent=currentLang==='zh'?'English':'中文';document.querySelectorAll('[data-i18n]').forEach(element=&gt;{const key=element.getAttribute('data-i18n');const keys=key.split('.');let value=lang;for(const k of keys){if(value&amp;&amp;value[k])value=value[k];else{value=key;break}}element.textContent=value});setGreeting();if(document.getElementById('page-home').classList.contains('active')){renderTasks()}const pageTitles={'home':lang.nav.home,'breathe':lang.nav.breathe};const activePage=document.querySelector('.page.active');if(activePage){const pageId=activePage.id.replace('page-','');document.getElementById('page-title').textContent=pageTitles[pageId]}}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function setGreeting(){const hour=new Date().getHours();const lang=i18n[currentLang];let greeting,subtitle;if(hour&lt;12){greeting=lang.title.morning;subtitle=lang.subtitle.morning}else if(hour&lt;18){greeting=lang.title.afternoon;subtitle=lang.subtitle.afternoon}else{greeting=lang.title.evening;subtitle=lang.subtitle.evening}document.getElementById('page-title').textContent=greeting;document.getElementById('subtitle').textContent=subtitle}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function renderTasks(){const lang=i18n[currentLang];const taskContainer=document.getElementById('task-list');const tasks=lang.tasks.items;const currentStatus=[];document.querySelectorAll('.task-item').forEach(item=&gt;{currentStatus.push(item.classList.contains('completed'))});taskContainer.innerHTML='';tasks.forEach((task,index)=&gt;{const div=document.createElement('div');div.className='task-item';if(currentStatus[index]){div.classList.add('completed')}div.onclick=()=&gt;toggleTask(div,task);div.innerHTML=`&lt;div class="task-checkbox"&gt;&lt;/div&gt;&lt;div class="task-text"&gt;${task}&lt;/div&gt;`;taskContainer.appendChild(div)});updateTaskProgress()}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function updateTaskProgress(){const lang=i18n[currentLang];const total=5;const completed=document.querySelectorAll('.task-item.completed').length;const progressText=lang.tasks.progress.replace('{completed}',completed).replace('{total}',total);document.getElementById('task-progress').textContent=progressText}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function toggleTask(element,originalTask){const lang=i18n[currentLang];const wasCompleted=element.classList.contains('completed');element.classList.toggle('completed');updateTaskProgress();if(!wasCompleted&amp;&amp;element.classList.contains('completed')){const taskText=element.querySelector('.task-text');const originalText=taskText.textContent;taskText.textContent=lang.feedback['task-complete'];setTimeout(()=&gt;{taskText.textContent=originalText;const total=5;const completed=document.querySelectorAll('.task-item.completed').length;if(completed===total){showFeedback('all-complete')}},1500)}}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function switchPage(pageId,navEl){const lang=i18n[currentLang];document.querySelectorAll('.page').forEach(el=&gt;el.classList.remove('active'));document.getElementById(`page-${pageId}`).classList.add('active');document.querySelectorAll('.nav-item').forEach(el=&gt;el.classList.remove('active'));navEl.classList.add('active');const pageTitles={'home':lang.nav.home,'breathe':lang.nav.breathe};document.getElementById('page-title').textContent=pageTitles[pageId]}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function showFeedback(type){const lang=i18n[currentLang];const message=lang.feedback[type]||type;document.getElementById('modal-message').textContent=message;document.getElementById('feedback-modal').classList.add('active');setTimeout(()=&gt;{document.querySelector('.modal-close').focus()},100)}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function hideFeedback(){document.getElementById('feedback-modal').classList.remove('active')}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function setupSOS(){const SOS_NUMBER="13296633902";const SOS_MESSAGE="我现在感觉不太好，如果你方便的话，能联系我一下吗？";const sosBtn=document.getElementById('sos-btn');sosBtn.href=`sms:${SOS_NUMBER}?&amp;body=${encodeURIComponent(SOS_MESSAGE)}`}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function setupBreathing(){const circle=document.getElementById('breathe-circle');const text=document.getElementById('breathe-instruction');function toggleBreathing(){const lang=i18n[currentLang];if(!isBreathing){isBreathing=true;circle.classList.add('breathing');text.querySelector('[data-i18n]').textContent=lang.breathe.inhale;breatheInterval=setInterval(()=&gt;{const currentText=text.querySelector('[data-i18n]').textContent;if(currentText===lang.breathe.inhale){text.querySelector('[data-i18n]').textContent=lang.breathe.exhale}else{text.querySelector('[data-i18n]').textContent=lang.breathe.inhale}},4000)}else{isBreathing=false;circle.classList.remove('breathing');text.querySelector('[data-i18n]').textContent=lang.breathe.start;clearInterval(breatheInterval)}}circle.onclick=toggleBreathing;circle.addEventListener('keydown',(e)=&gt;{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggleBreathing()}})}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function setupAccessibility(){document.getElementById('feedback-modal').addEventListener('click',function(e){if(e.target===this)hideFeedback()});document.addEventListener('keydown',function(e){if(e.key==='Escape')hideFeedback()})}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.body.addEventListener('touchmove',function(e){if(e.target.closest('#app-content'))return;e.preventDefault()},{passive:false});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>init();setupBreathing();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
